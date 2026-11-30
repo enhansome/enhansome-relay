@@ -21,7 +21,7 @@
                 "open_issues": 398,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16945,
+                "stars": 16947,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -57,7 +57,7 @@
                 "open_issues": 398,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16945,
+                "stars": 16947,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -520,7 +520,7 @@
                 "open_issues": 398,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16945,
+                "stars": 16947,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -904,7 +904,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:28:16.886Z",
+    "last_updated": "2026-11-30T11:40:36.439Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources for Relay",
