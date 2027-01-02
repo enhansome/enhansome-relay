@@ -17,11 +17,11 @@
                 "id": 40518025,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T18:08:06Z",
-                "open_issues": 407,
+                "last_commit": "2027-01-01T17:09:00Z",
+                "open_issues": 338,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16951,
+                "stars": 16962,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -53,11 +53,11 @@
                 "id": 40518025,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T18:08:06Z",
-                "open_issues": 407,
+                "last_commit": "2027-01-01T17:09:00Z",
+                "open_issues": 338,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16951,
+                "stars": 16962,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -89,11 +89,11 @@
                 "id": 42077966,
                 "language": "JavaScript",
                 "license": "CC0-1.0",
-                "last_commit": "2026-12-02T20:14:46Z",
+                "last_commit": "2026-12-29T01:40:10Z",
                 "open_issues": 41,
                 "owner": "taion",
                 "repo": "relay-todomvc",
-                "stars": 158,
+                "stars": 156,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:22:38.170Z"
@@ -190,7 +190,7 @@
                 "open_issues": 25,
                 "owner": "graphql",
                 "repo": "graphql-relay-js",
-                "stars": 1545,
+                "stars": 1544,
                 "topics": [
                   "graphql",
                   "relay"
@@ -288,7 +288,7 @@
                 "id": 42072677,
                 "language": "JavaScript",
                 "license": "CC0-1.0",
-                "last_commit": "2026-12-02T20:42:09Z",
+                "last_commit": "2027-01-01T23:10:34Z",
                 "open_issues": 14,
                 "owner": "relay-tools",
                 "repo": "relay-local-schema",
@@ -356,11 +356,11 @@
                     "id": 40508605,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T01:35:08Z",
-                    "open_issues": 885,
+                    "last_commit": "2027-01-01T00:16:46Z",
+                    "open_issues": 926,
                     "owner": "meta",
                     "repo": "relay",
-                    "stars": 18986,
+                    "stars": 18992,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:22:38.170Z"
@@ -503,7 +503,7 @@
                     "open_issues": 87,
                     "owner": "skevy",
                     "repo": "graphiql-app",
-                    "stars": 2968,
+                    "stars": 2966,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:22:38.170Z"
@@ -516,11 +516,11 @@
                 "id": 40518025,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T18:08:06Z",
-                "open_issues": 407,
+                "last_commit": "2027-01-01T17:09:00Z",
+                "open_issues": 338,
                 "owner": "graphql",
                 "repo": "graphiql",
-                "stars": 16951,
+                "stars": 16962,
                 "topics": [
                   "codemirror",
                   "graphiql",
@@ -545,7 +545,7 @@
                 "id": 42072677,
                 "language": "JavaScript",
                 "license": "CC0-1.0",
-                "last_commit": "2026-12-02T20:42:09Z",
+                "last_commit": "2027-01-01T23:10:34Z",
                 "open_issues": 14,
                 "owner": "relay-tools",
                 "repo": "relay-local-schema",
@@ -577,7 +577,7 @@
                 "open_issues": 9,
                 "owner": "kriasoft",
                 "repo": "graphql-starter-kit",
-                "stars": 3965,
+                "stars": 3961,
                 "topics": [
                   "api",
                   "boilerplate",
@@ -619,7 +619,7 @@
                 "open_issues": 0,
                 "owner": "facebookarchive",
                 "repo": "relay-starter-kit",
-                "stars": 1005,
+                "stars": 1003,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:22:38.170Z"
@@ -640,7 +640,7 @@
                 "open_issues": 6,
                 "owner": "lvarayut",
                 "repo": "relay-fullstack",
-                "stars": 977,
+                "stars": 976,
                 "topics": [
                   "boilerplate",
                   "graphql",
@@ -746,7 +746,7 @@
                 "open_issues": 8,
                 "owner": "graphql-go",
                 "repo": "relay",
-                "stars": 423,
+                "stars": 424,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:22:38.170Z"
@@ -795,7 +795,7 @@
                 "open_issues": 25,
                 "owner": "graphql",
                 "repo": "graphql-relay-js",
-                "stars": 1545,
+                "stars": 1544,
                 "topics": [
                   "graphql",
                   "relay"
@@ -823,7 +823,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2023-02-27T18:38:50Z",
-                "open_issues": 12,
+                "open_issues": 14,
                 "owner": "graphql-python",
                 "repo": "graphql-relay-py",
                 "stars": 143,
@@ -885,7 +885,7 @@
                 "id": 40775961,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-07T11:21:41Z",
+                "last_commit": "2026-12-30T03:49:26Z",
                 "open_issues": 10,
                 "owner": "sangria-graphql",
                 "repo": "sangria-relay",
@@ -904,7 +904,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T00:33:37.215Z",
+    "last_updated": "2027-01-02T09:17:44.357Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources for Relay",
